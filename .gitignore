@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv
+venv
+ENV
+
+# Database files
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IPython
+ipython_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+.Library/
+
+# Env files
+.env
+
+# LangGraph specific
+.langgraph
+
+# PyPI cache
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# PyCharm
+.idea/
+*.iws
+
+# VS Code
+.vscode/
+
+# Conda
+conda-meta/
+
+# Ollama/ML specific
+*.gguf
+models/
+.env
+*.env
+-Junior.env
+.venv/
+.freebuff/
